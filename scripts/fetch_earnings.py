@@ -7,7 +7,7 @@ import requests
 import yfinance as yf
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-OUT_DIR = ROOT_DIR / "docs" / "data"
+OUT_DIR = ROOT_DIR / "public" / "data"
 
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 SEC_COMPANY_FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"

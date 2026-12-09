@@ -1,0 +1,259 @@
+{
+  "ticker": "MSFT",
+  "cik": "0000789019",
+  "updated_at": "2026-12-09T17:18:53.595300+00:00",
+  "sec_recent_revenue": [
+    {
+      "concept": "Revenues",
+      "form": "10-Q",
+      "fy": 2011,
+      "fp": "Q2",
+      "start": "2010-07-01",
+      "end": "2010-12-31",
+      "filed": "2011-01-27",
+      "value_usd": 36148000000,
+      "accession": "0001193125-11-015947"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-Q",
+      "fy": 2011,
+      "fp": "Q2",
+      "start": "2009-07-01",
+      "end": "2009-12-31",
+      "filed": "2011-01-27",
+      "value_usd": 31942000000,
+      "accession": "0001193125-11-015947"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-Q",
+      "fy": 2011,
+      "fp": "Q1",
+      "start": "2010-07-01",
+      "end": "2010-09-30",
+      "filed": "2010-10-28",
+      "value_usd": 16195000000,
+      "accession": "0001193125-10-239825"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-Q",
+      "fy": 2011,
+      "fp": "Q1",
+      "start": "2009-07-01",
+      "end": "2009-09-30",
+      "filed": "2010-10-28",
+      "value_usd": 12920000000,
+      "accession": "0001193125-10-239825"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-K",
+      "fy": 2010,
+      "fp": "FY",
+      "start": "2009-07-01",
+      "end": "2010-06-30",
+      "filed": "2010-07-30",
+      "value_usd": 62484000000,
+      "accession": "0001193125-10-171791"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-K",
+      "fy": 2010,
+      "fp": "FY",
+      "start": "2010-01-01",
+      "end": "2010-03-31",
+      "filed": "2010-07-30",
+      "value_usd": 14503000000,
+      "accession": "0001193125-10-171791"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-K",
+      "fy": 2010,
+      "fp": "FY",
+      "start": "2009-10-01",
+      "end": "2009-12-31",
+      "filed": "2010-07-30",
+      "value_usd": 19022000000,
+      "accession": "0001193125-10-171791"
+    },
+    {
+      "concept": "Revenues",
+      "form": "10-K",
+      "fy": 2010,
+      "fp": "FY",
+      "start": "2009-07-01",
+      "end": "2009-09-30",
+      "filed": "2010-07-30",
+      "value_usd": 12920000000,
+      "accession": "0001193125-10-171791"
+    }
+  ],
+  "market_estimates_and_history": {
+    "earnings_dates": [
+      {
+        "date": "2027-01-27T16:00:00-05:00",
+        "EPS Estimate": 4.85,
+        "Reported EPS": null,
+        "Surprise(%)": null
+      },
+      {
+        "date": "2026-10-28T16:00:00-04:00",
+        "EPS Estimate": 4.72,
+        "Reported EPS": 4.89,
+        "Surprise(%)": 3.59
+      },
+      {
+        "date": "2026-07-29T16:00:00-04:00",
+        "EPS Estimate": 4.24,
+        "Reported EPS": 4.74,
+        "Surprise(%)": 11.81
+      },
+      {
+        "date": "2026-04-29T16:00:00-04:00",
+        "EPS Estimate": 4.07,
+        "Reported EPS": 4.27,
+        "Surprise(%)": 4.85
+      },
+      {
+        "date": "2026-01-28T16:00:00-05:00",
+        "EPS Estimate": 3.92,
+        "Reported EPS": 4.14,
+        "Surprise(%)": 5.69
+      },
+      {
+        "date": "2025-10-29T16:00:00-04:00",
+        "EPS Estimate": 3.66,
+        "Reported EPS": 4.13,
+        "Surprise(%)": 12.73
+      },
+      {
+        "date": "2025-07-30T16:00:00-04:00",
+        "EPS Estimate": 3.38,
+        "Reported EPS": 3.65,
+        "Surprise(%)": 8.09
+      },
+      {
+        "date": "2025-04-30T16:00:00-04:00",
+        "EPS Estimate": 3.22,
+        "Reported EPS": 3.46,
+        "Surprise(%)": 7.4
+      },
+      {
+        "date": "2025-01-29T16:00:00-05:00",
+        "EPS Estimate": 3.12,
+        "Reported EPS": 3.23,
+        "Surprise(%)": 3.47
+      },
+      {
+        "date": "2024-10-30T16:00:00-04:00",
+        "EPS Estimate": 3.11,
+        "Reported EPS": 3.3,
+        "Surprise(%)": 6.13
+      },
+      {
+        "date": "2024-07-30T16:00:00-04:00",
+        "EPS Estimate": 2.94,
+        "Reported EPS": 2.95,
+        "Surprise(%)": 0.23
+      },
+      {
+        "date": "2024-04-25T16:00:00-04:00",
+        "EPS Estimate": 2.84,
+        "Reported EPS": 2.94,
+        "Surprise(%)": 3.4
+      }
+    ],
+    "earnings_history": [
+      {
+        "epsActual": 4.14,
+        "epsEstimate": 3.91702,
+        "epsDifference": 0.22,
+        "surprisePercent": 0.056900002,
+        "methodology": "normalized"
+      },
+      {
+        "epsActual": 4.27,
+        "epsEstimate": 4.07243,
+        "epsDifference": 0.2,
+        "surprisePercent": 0.048499998,
+        "methodology": "normalized"
+      },
+      {
+        "epsActual": 4.74,
+        "epsEstimate": 4.23939,
+        "epsDifference": 0.5,
+        "surprisePercent": 0.1181,
+        "methodology": "normalized"
+      },
+      {
+        "epsActual": 4.89,
+        "epsEstimate": 4.72072,
+        "epsDifference": 0.17,
+        "surprisePercent": 0.0359,
+        "methodology": "normalized"
+      }
+    ],
+    "revenue_estimate": {
+      "avg": {
+        "0q": 96690198770,
+        "+1q": 99311394530,
+        "0y": 396060068490,
+        "+1y": 478442061880
+      },
+      "low": {
+        "0q": 95582000000,
+        "+1q": 96312000000,
+        "0y": 385062000000,
+        "+1y": 437636000000
+      },
+      "high": {
+        "0q": 97868000000,
+        "+1q": 102264000000,
+        "0y": 403797000000,
+        "+1y": 504609000000
+      },
+      "numberOfAnalysts": {
+        "0q": 39,
+        "+1q": 37,
+        "0y": 50,
+        "+1y": 54
+      },
+      "yearAgoRevenue": {
+        "0q": 81273000000,
+        "+1q": 82886000000,
+        "0y": 331839000000,
+        "+1y": 396060068490
+      },
+      "growth": {
+        "0q": 0.18969999,
+        "+1q": 0.1982,
+        "0y": 0.1935,
+        "+1y": 0.20799999
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_trend": {},
+    "calendar": {
+      "Dividend Date": "2027-03-11",
+      "Ex-Dividend Date": "2027-02-18",
+      "Earnings Date": [
+        "2027-01-27"
+      ],
+      "Earnings High": 4.97073,
+      "Earnings Low": 4.78,
+      "Earnings Average": 4.85284,
+      "Revenue High": 97868000000,
+      "Revenue Low": 95582000000,
+      "Revenue Average": 96690198770
+    }
+  }
+}

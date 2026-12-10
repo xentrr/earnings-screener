@@ -1,7 +1,7 @@
 {
   "ticker": "META",
   "cik": "0001326801",
-  "updated_at": "2026-12-09T17:18:53.595300+00:00",
+  "updated_at": "2026-12-10T07:51:29.973952+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -114,9 +114,9 @@
       },
       {
         "date": "2026-04-29T16:00:00-04:00",
-        "EPS Estimate": 6.82,
-        "Reported EPS": 7.31,
-        "Surprise(%)": 7.2
+        "EPS Estimate": 6.66,
+        "Reported EPS": 10.44,
+        "Surprise(%)": 56.79
       },
       {
         "date": "2026-01-28T16:00:00-05:00",
@@ -126,33 +126,33 @@
       },
       {
         "date": "2025-10-29T16:00:00-04:00",
-        "EPS Estimate": 6.67,
-        "Reported EPS": 7.25,
-        "Surprise(%)": 8.66
+        "EPS Estimate": 6.71,
+        "Reported EPS": 1.05,
+        "Surprise(%)": -84.34
       },
       {
         "date": "2025-07-30T16:00:00-04:00",
-        "EPS Estimate": 5.86,
+        "EPS Estimate": 5.9,
         "Reported EPS": 7.14,
-        "Surprise(%)": 21.82
+        "Surprise(%)": 20.96
       },
       {
         "date": "2025-04-30T16:00:00-04:00",
-        "EPS Estimate": 5.21,
+        "EPS Estimate": 5.22,
         "Reported EPS": 6.43,
-        "Surprise(%)": 23.53
+        "Surprise(%)": 23.11
       },
       {
         "date": "2025-01-29T16:00:00-05:00",
-        "EPS Estimate": 6.74,
+        "EPS Estimate": 6.76,
         "Reported EPS": 8.02,
-        "Surprise(%)": 19.0
+        "Surprise(%)": 18.67
       },
       {
         "date": "2024-10-30T16:00:00-04:00",
-        "EPS Estimate": 5.3,
+        "EPS Estimate": 5.29,
         "Reported EPS": 6.03,
-        "Surprise(%)": 13.86
+        "Surprise(%)": 13.94
       },
       {
         "date": "2024-07-31T16:00:00-04:00",
@@ -162,9 +162,9 @@
       },
       {
         "date": "2024-04-24T16:00:00-04:00",
-        "EPS Estimate": 4.36,
+        "EPS Estimate": 4.32,
         "Reported EPS": 4.71,
-        "Surprise(%)": 8.11
+        "Surprise(%)": 8.92
       }
     ],
     "earnings_history": [

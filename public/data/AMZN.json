@@ -1,7 +1,7 @@
 {
   "ticker": "AMZN",
   "cik": "0001018724",
-  "updated_at": "2026-12-09T17:18:53.595300+00:00",
+  "updated_at": "2026-12-10T07:51:29.973952+00:00",
   "sec_recent_revenue": [
     {
       "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -132,27 +132,27 @@
       },
       {
         "date": "2025-07-31T16:00:00-04:00",
-        "EPS Estimate": 1.32,
+        "EPS Estimate": 1.33,
         "Reported EPS": 1.68,
-        "Surprise(%)": 27.19
+        "Surprise(%)": 26.13
       },
       {
         "date": "2025-05-01T16:00:00-04:00",
         "EPS Estimate": 1.36,
         "Reported EPS": 1.59,
-        "Surprise(%)": 16.77
+        "Surprise(%)": 17.08
       },
       {
         "date": "2025-02-06T16:00:00-05:00",
         "EPS Estimate": 1.48,
         "Reported EPS": 1.86,
-        "Surprise(%)": 25.29
+        "Surprise(%)": 25.36
       },
       {
         "date": "2024-10-31T16:00:00-04:00",
         "EPS Estimate": 1.14,
         "Reported EPS": 1.43,
-        "Surprise(%)": 25.22
+        "Surprise(%)": 25.17
       },
       {
         "date": "2024-08-01T12:00:00-04:00",

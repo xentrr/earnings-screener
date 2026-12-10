@@ -1,7 +1,7 @@
 {
   "ticker": "AVGO",
   "cik": "0001730168",
-  "updated_at": "2026-12-09T17:18:53.595300+00:00",
+  "updated_at": "2026-12-10T07:51:29.973952+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -97,14 +97,14 @@
       {
         "date": "2026-12-09T16:00:00-05:00",
         "EPS Estimate": 3.83,
-        "Reported EPS": null,
-        "Surprise(%)": null
+        "Reported EPS": 3.91,
+        "Surprise(%)": 2.14
       },
       {
         "date": "2026-09-02T16:00:00-04:00",
         "EPS Estimate": 3.24,
-        "Reported EPS": null,
-        "Surprise(%)": null
+        "Reported EPS": 3.32,
+        "Surprise(%)": 2.53
       },
       {
         "date": "2026-06-03T16:00:00-04:00",
@@ -169,13 +169,6 @@
     ],
     "earnings_history": [
       {
-        "epsActual": 1.95,
-        "epsEstimate": 1.86817,
-        "epsDifference": 0.08,
-        "surprisePercent": 0.0438,
-        "methodology": "normalized"
-      },
-      {
         "epsActual": 2.05,
         "epsEstimate": 2.02326,
         "epsDifference": 0.03,
@@ -195,44 +188,51 @@
         "epsDifference": 0.08,
         "surprisePercent": 0.0253,
         "methodology": "normalized"
+      },
+      {
+        "epsActual": 3.91,
+        "epsEstimate": 3.82818,
+        "epsDifference": 0.08,
+        "surprisePercent": 0.0214,
+        "methodology": "normalized"
       }
     ],
     "revenue_estimate": {
       "avg": {
-        "0q": 34893761030,
-        "+1q": 36975595170,
-        "0y": 105967366060,
-        "+1y": 174446944370
+        "0q": 38799264880,
+        "+1q": 41630048480,
+        "0y": 178269661230,
+        "+1y": 275848964530
       },
       "low": {
-        "0q": 34454000000,
-        "+1q": 34097000000,
-        "0y": 105543000000,
-        "+1y": 161893000000
+        "0q": 38700000000,
+        "+1q": 40701000000,
+        "0y": 176121000000,
+        "+1y": 176486940000
       },
       "high": {
-        "0q": 35591502020,
-        "+1q": 38796000000,
-        "0y": 106680502000,
-        "+1y": 194141000000
+        "0q": 39222555000,
+        "+1q": 43417100000,
+        "0y": 180888000000,
+        "+1y": 301657000000
       },
       "numberOfAnalysts": {
-        "0q": 38,
-        "+1q": 35,
-        "0y": 44,
-        "+1y": 49
+        "0q": 13,
+        "+1q": 13,
+        "0y": 16,
+        "+1y": 43
       },
       "yearAgoRevenue": {
-        "0q": 18015000000,
-        "+1q": 19311000000,
-        "0y": 63887000000,
-        "+1y": 105967366060
+        "0q": 19311000000,
+        "+1q": 22187000000,
+        "0y": 106531000000,
+        "+1y": 178269661230
       },
       "growth": {
-        "0q": 0.9369,
-        "+1q": 0.91470003,
-        "0y": 0.65870005,
-        "+1y": 0.6462
+        "0q": 1.0092,
+        "+1q": 0.8763,
+        "0y": 0.6734,
+        "+1y": 0.5474
       },
       "currency": {
         "0q": "USD",
@@ -248,12 +248,12 @@
       "Earnings Date": [
         "2026-12-09"
       ],
-      "Earnings High": 3.91,
-      "Earnings Low": 3.53,
-      "Earnings Average": 3.82818,
-      "Revenue High": 35591502020,
-      "Revenue Low": 34454000000,
-      "Revenue Average": 34893761030
+      "Earnings High": 4.38,
+      "Earnings Low": 4.21,
+      "Earnings Average": 4.25419,
+      "Revenue High": 39222555000,
+      "Revenue Low": 38700000000,
+      "Revenue Average": 38799264880
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:18:53.595300+00:00",
+  "updated_at": "2026-12-10T07:51:29.973952+00:00",
   "companies": [
     {
       "ticker": "AAPL",
@@ -18,8 +18,8 @@
     {
       "ticker": "NVDA",
       "cik": "0001045810",
-      "latest_sec_revenue_usd": 177837000000,
-      "latest_sec_filed": "2026-08-26",
+      "latest_sec_revenue_usd": 293681000000,
+      "latest_sec_filed": "2026-12-09",
       "data_file": "data/NVDA.json"
     },
     {

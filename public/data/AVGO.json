@@ -1,7 +1,7 @@
 {
   "ticker": "AVGO",
   "cik": "0001730168",
-  "updated_at": "2026-12-10T07:51:29.973952+00:00",
+  "updated_at": "2026-12-10T21:44:25.645397+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -95,6 +95,12 @@
   "market_estimates_and_history": {
     "earnings_dates": [
       {
+        "date": "2027-03-03T16:00:00-05:00",
+        "EPS Estimate": 4.28,
+        "Reported EPS": null,
+        "Surprise(%)": null
+      },
+      {
         "date": "2026-12-09T16:00:00-05:00",
         "EPS Estimate": 3.83,
         "Reported EPS": 3.91,
@@ -159,12 +165,6 @@
         "EPS Estimate": 1.08,
         "Reported EPS": 1.1,
         "Surprise(%)": 1.08
-      },
-      {
-        "date": "2024-03-07T16:00:00-05:00",
-        "EPS Estimate": 1.04,
-        "Reported EPS": 1.1,
-        "Surprise(%)": 5.44
       }
     ],
     "earnings_history": [
@@ -246,7 +246,7 @@
       "Dividend Date": "2026-09-30",
       "Ex-Dividend Date": "2026-09-21",
       "Earnings Date": [
-        "2026-12-09"
+        "2027-03-03"
       ],
       "Earnings High": 4.38,
       "Earnings Low": 4.21,

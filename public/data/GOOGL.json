@@ -1,7 +1,7 @@
 {
   "ticker": "GOOGL",
   "cik": "0001652044",
-  "updated_at": "2026-12-16T01:48:23.968096+00:00",
+  "updated_at": "2026-12-16T16:33:59.321417+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -140,7 +140,7 @@
         "date": "2025-04-24T16:00:00-04:00",
         "EPS Estimate": 2.01,
         "Reported EPS": 2.81,
-        "Surprise(%)": 40.1
+        "Surprise(%)": 39.84
       },
       {
         "date": "2025-02-04T16:00:00-05:00",
@@ -156,9 +156,9 @@
       },
       {
         "date": "2024-07-23T16:00:00-04:00",
-        "EPS Estimate": 1.85,
+        "EPS Estimate": 1.84,
         "Reported EPS": 1.89,
-        "Surprise(%)": 2.4
+        "Surprise(%)": 2.54
       },
       {
         "date": "2024-04-25T16:00:00-04:00",

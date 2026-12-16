@@ -1,7 +1,7 @@
 {
   "ticker": "SPCX",
   "cik": "0001181412",
-  "updated_at": "2026-12-15T00:05:19.429207+00:00",
+  "updated_at": "2026-12-16T01:48:23.968096+00:00",
   "sec_recent_revenue": [
     {
       "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -52,7 +52,7 @@
     "earnings_dates": [
       {
         "date": "2027-02-09T16:00:00-05:00",
-        "EPS Estimate": 0.4,
+        "EPS Estimate": 0.39,
         "Reported EPS": null,
         "Surprise(%)": null
       },
@@ -94,10 +94,10 @@
     ],
     "revenue_estimate": {
       "avg": {
-        "0q": 22772328980,
-        "+1q": 33527342709,
-        "0y": 49186735640,
-        "+1y": 183949773620
+        "0q": 22778662320,
+        "+1q": 33461298890,
+        "0y": 49191120260,
+        "+1y": 183643098620
       },
       "low": {
         "0q": 19094500000,
@@ -106,14 +106,14 @@
         "+1y": 71745000000
       },
       "high": {
-        "0q": 25030000000,
+        "0q": 25201000000,
         "+1q": 36863032480,
         "0y": 53101000000,
         "+1y": 290061000000
       },
       "numberOfAnalysts": {
         "0q": 27,
-        "+1q": 16,
+        "+1q": 15,
         "0y": 39,
         "+1y": 40
       },
@@ -121,13 +121,13 @@
         "0q": null,
         "+1q": null,
         "0y": null,
-        "+1y": 49186735640.0
+        "+1y": 49191120260.0
       },
       "growth": {
         "0q": null,
         "+1q": null,
         "0y": null,
-        "+1y": 2.7398002
+        "+1y": 2.7333
       },
       "currency": {
         "0q": "USD",
@@ -144,9 +144,9 @@
       "Earnings High": 0.75029,
       "Earnings Low": 0.07,
       "Earnings Average": 0.36248,
-      "Revenue High": 25030000000,
+      "Revenue High": 25201000000,
       "Revenue Low": 19094500000,
-      "Revenue Average": 22772328980
+      "Revenue Average": 22778662320
     }
   }
 }

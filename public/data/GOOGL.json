@@ -1,7 +1,7 @@
 {
   "ticker": "GOOGL",
   "cik": "0001652044",
-  "updated_at": "2026-12-17T12:11:43.611790+00:00",
+  "updated_at": "2026-12-18T11:50:42.012545+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -248,6 +248,7 @@
       "Earnings Date": [
         "2027-02-03"
       ],
+      "Is Earnings Date Estimate": true,
       "Earnings High": 3.72,
       "Earnings Low": 2.89611,
       "Earnings Average": 3.24875,

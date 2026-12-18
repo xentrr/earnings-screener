@@ -1,7 +1,7 @@
 {
   "ticker": "AVGO",
   "cik": "0001730168",
-  "updated_at": "2026-12-17T12:11:43.611790+00:00",
+  "updated_at": "2026-12-18T11:50:42.012545+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -255,6 +255,7 @@
       "Earnings Date": [
         "2027-03-03"
       ],
+      "Is Earnings Date Estimate": false,
       "Earnings High": 3.91,
       "Earnings Low": 3.53,
       "Earnings Average": 3.82818,

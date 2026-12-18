@@ -1,7 +1,7 @@
 {
   "ticker": "WMT",
   "cik": "0000104169",
-  "updated_at": "2026-12-17T12:11:43.611790+00:00",
+  "updated_at": "2026-12-18T11:50:42.012545+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -248,6 +248,7 @@
       "Earnings Date": [
         "2027-02-18"
       ],
+      "Is Earnings Date Estimate": false,
       "Earnings High": 0.83,
       "Earnings Low": 0.69424,
       "Earnings Average": 0.77631,

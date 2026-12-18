@@ -1,7 +1,7 @@
 {
   "ticker": "MSFT",
   "cik": "0000789019",
-  "updated_at": "2026-12-17T12:11:43.611790+00:00",
+  "updated_at": "2026-12-18T11:50:42.012545+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -248,6 +248,7 @@
       "Earnings Date": [
         "2027-01-27"
       ],
+      "Is Earnings Date Estimate": true,
       "Earnings High": 4.97073,
       "Earnings Low": 4.78,
       "Earnings Average": 4.85298,

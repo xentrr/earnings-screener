@@ -1,7 +1,7 @@
 {
   "ticker": "SPCX",
   "cik": "0001181412",
-  "updated_at": "2026-12-17T12:11:43.611790+00:00",
+  "updated_at": "2026-12-18T11:50:42.012545+00:00",
   "sec_recent_revenue": [
     {
       "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -141,6 +141,7 @@
       "Earnings Date": [
         "2027-02-09"
       ],
+      "Is Earnings Date Estimate": true,
       "Earnings High": 0.75029,
       "Earnings Low": 0.07,
       "Earnings Average": 0.36248,

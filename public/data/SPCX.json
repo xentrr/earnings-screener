@@ -1,7 +1,7 @@
 {
   "ticker": "SPCX",
   "cik": "0001181412",
-  "updated_at": "2026-12-23T12:56:57.037228+00:00",
+  "updated_at": "2026-12-24T13:01:50.976849+00:00",
   "sec_recent_revenue": [
     {
       "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -95,7 +95,7 @@
     "revenue_estimate": {
       "avg": {
         "0q": 22784265020,
-        "+1q": 33461298890,
+        "+1q": 33492030209,
         "0y": 49184824080,
         "+1y": 183182968740
       },
@@ -113,7 +113,7 @@
       },
       "numberOfAnalysts": {
         "0q": 27,
-        "+1q": 15,
+        "+1q": 16,
         "0y": 40,
         "+1y": 41
       },

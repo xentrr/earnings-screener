@@ -1,7 +1,7 @@
 {
   "ticker": "NVDA",
   "cik": "0001045810",
-  "updated_at": "2026-12-24T13:01:50.976849+00:00",
+  "updated_at": "2026-12-25T12:54:18.792887+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -251,7 +251,7 @@
       "Is Earnings Date Estimate": true,
       "Earnings High": 3.11,
       "Earnings Low": 2.54,
-      "Earnings Average": 2.86706,
+      "Earnings Average": 2.87212,
       "Revenue High": 138004000000,
       "Revenue Low": 116668000000,
       "Revenue Average": 130445035360

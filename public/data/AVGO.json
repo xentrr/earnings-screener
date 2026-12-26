@@ -1,7 +1,7 @@
 {
   "ticker": "AVGO",
   "cik": "0001730168",
-  "updated_at": "2026-12-25T12:54:18.792887+00:00",
+  "updated_at": "2026-12-26T12:14:06.856816+00:00",
   "sec_recent_revenue": [
     {
       "concept": "Revenues",
@@ -109,8 +109,8 @@
       {
         "date": "2026-09-02T16:00:00-04:00",
         "EPS Estimate": 3.24,
-        "Reported EPS": null,
-        "Surprise(%)": null
+        "Reported EPS": 3.32,
+        "Surprise(%)": 2.53
       },
       {
         "date": "2026-06-03T16:00:00-04:00",
